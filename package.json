@@ -2,11 +2,14 @@
   "name": "sabore-themes",
   "displayName": "Sabore Themes",
   "description": "Three dark themes and culinary product icons inspired by Sabore: Sabore, Emerald Florest, and Rosewood.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "sabore-team",
   "repository": {
     "type": "git",
     "url": "https://github.com/zenvexy/Sabore-Extension.git"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/zenvexy"
   },
   "license": "GPL-3.0-only",
   "engines": {
