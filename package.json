@@ -1,0 +1,79 @@
+{
+  "name": "sabore-themes",
+  "displayName": "Sabore Themes",
+  "description": "Three dark themes and culinary product icons inspired by Sabore: Sabore, Emerald Florest, and Rosewood.",
+  "version": "0.1.0",
+  "publisher": "sabore-team",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zenvexy/Sabore-Extension.git"
+  },
+  "license": "GPL-3.0-only",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "sabore",
+    "theme",
+    "themes",
+    "color-theme",
+    "dark-theme",
+    "dark",
+    "syntax-highlighting",
+    "color-scheme",
+    "green",
+    "forest",
+    "emerald",
+    "florest",
+    "pink",
+    "rose",
+    "rosewood",
+    "coral",
+    "nature",
+    "cozy",
+    "cooking",
+    "kitchen",
+    "food",
+    "recipe",
+    "product-icons",
+    "culinary",
+    "baking",
+    "cuisine",
+    "culinary-theme",
+    "food-theme",
+    "gastronomy",
+    "chef"
+  ],
+  "icon": "Assets/icon.png",
+  "galleryBanner": {
+    "color": "#13221C",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Sabore",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sabore-default-color-theme.json"
+      },
+      {
+        "label": "Emerald Florest",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sabore-emerald-florest-color-theme.json"
+      },
+      {
+        "label": "Rosewood",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sabore-rose-color-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "sabore-product-icons",
+        "label": "Sabore Product Icons",
+        "path": "./product-icons/sabore-product-icon-theme.json"
+      }
+    ]
+  }
+}

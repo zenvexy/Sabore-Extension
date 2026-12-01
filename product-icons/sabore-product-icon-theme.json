@@ -1,0 +1,109 @@
+{
+  "fonts": [
+    {
+      "id": "sabore-product-icons",
+      "src": [
+        {
+          "path": "./sabore-product-icons.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "explorer-view-icon": {
+      "fontCharacter": "\\e001",
+      "fontId": "sabore-product-icons"
+    },
+    "book": {
+      "fontCharacter": "\\e001",
+      "fontId": "sabore-product-icons"
+    },
+    "search-view-icon": {
+      "fontCharacter": "\\e002",
+      "fontId": "sabore-product-icons"
+    },
+    "search": {
+      "fontCharacter": "\\e002",
+      "fontId": "sabore-product-icons"
+    },
+    "source-control-view-icon": {
+      "fontCharacter": "\\e003",
+      "fontId": "sabore-product-icons"
+    },
+    "source-control": {
+      "fontCharacter": "\\e003",
+      "fontId": "sabore-product-icons"
+    },
+    "git-branch": {
+      "fontCharacter": "\\e003",
+      "fontId": "sabore-product-icons"
+    },
+    "run-view-icon": {
+      "fontCharacter": "\\e004",
+      "fontId": "sabore-product-icons"
+    },
+    "debug-alt": {
+      "fontCharacter": "\\e004",
+      "fontId": "sabore-product-icons"
+    },
+    "extensions-view-icon": {
+      "fontCharacter": "\\e005",
+      "fontId": "sabore-product-icons"
+    },
+    "extensions": {
+      "fontCharacter": "\\e005",
+      "fontId": "sabore-product-icons"
+    },
+    "settings-view-bar-icon": {
+      "fontCharacter": "\\e006",
+      "fontId": "sabore-product-icons"
+    },
+    "settings-gear": {
+      "fontCharacter": "\\e006",
+      "fontId": "sabore-product-icons"
+    },
+    "gear": {
+      "fontCharacter": "\\e006",
+      "fontId": "sabore-product-icons"
+    },
+    "chat-view-icon": {
+      "fontCharacter": "\\e007",
+      "fontId": "sabore-product-icons"
+    },
+    "chat-sparkle": {
+      "fontCharacter": "\\e007",
+      "fontId": "sabore-product-icons"
+    },
+    "copilot": {
+      "fontCharacter": "\\e007",
+      "fontId": "sabore-product-icons"
+    },
+    "hubot": {
+      "fontCharacter": "\\e007",
+      "fontId": "sabore-product-icons"
+    },
+    "chat-editor-label-icon": {
+      "fontCharacter": "\\e007",
+      "fontId": "sabore-product-icons"
+    },
+    "terminal-view-icon": {
+      "fontCharacter": "\\e008",
+      "fontId": "sabore-product-icons"
+    },
+    "terminal": {
+      "fontCharacter": "\\e008",
+      "fontId": "sabore-product-icons"
+    },
+    "accounts-view-bar-icon": {
+      "fontCharacter": "\\e009",
+      "fontId": "sabore-product-icons"
+    },
+    "account": {
+      "fontCharacter": "\\e009",
+      "fontId": "sabore-product-icons"
+    }
+  }
+}
